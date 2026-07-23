@@ -1,10 +1,10 @@
-# 📚 Python Notes
+# 📚 Learning Python
 
 This repository contains resources for learning Python programming language. It includes notebooks with code examples that helps to understand Python concepts and practice coding. Hope it will be useful!
 
 # ✨ Main Features
 
-- Python Notes: My step-by-step guide to learn Python concepts.
+- Personal Notes: My step-by-step guide to learn Python concepts.
 - Code Examples: Ready-to-use code snippets for various functionalities.
 - Practice Problems: Exercises to test your understanding of Python.
 
@@ -31,7 +31,7 @@ learning-python/
 
 ```bash
 # Clone the repository
-git clone https://github.com/germanocastanho/python-notes
+git clone https://github.com/germanocastanho/learning-python
 cd python-notes/
 
 # Create a venv (optional)
