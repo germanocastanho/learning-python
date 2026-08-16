@@ -1,6 +1,6 @@
 # 📚 Learning Python
 
-This repository contains resources for learning Python programming language. It includes notebooks with code examples that helps to understand Python concepts and practice coding. Hope it will be useful!
+This repository contains structured resources for learning Python — my personal notes, compiled while learning the language. It covers core language fundamentals through interactive Jupyter notebooks, combining theory and practical examples to build solid programming skills step by step.
 
 # ✨ Main Features
 
@@ -12,13 +12,13 @@ This repository contains resources for learning Python programming language. It 
 
 ```markdown
 learning-python/
-    ├── notebooks/          # Jupyter notebooks with notes
-    ├── .gitignore          # Git ignore file
-    ├── AGENTS.md           # Documentation for agents
-    ├── CLAUDE.md           # Documentation for Claude Code
-    ├── LICENSE             # License information (GPL-3.0)
-    ├── README.md           # This README file
-    └── requirements.txt    # Python dependencies
+├── notebooks/ # Jupyter notebooks with notes
+├── .gitignore # Git ignore file
+├── AGENTS.md # Documentation for agents
+├── CLAUDE.md # Documentation for Claude Code
+├── LICENSE # License information (GPL-3.0)
+├── README.md # This README file
+└── requirements.txt # Python dependencies
 ```
 
 # ✅ Prerequisites
@@ -35,7 +35,7 @@ git clone https://github.com/germanocastanho/learning-python
 cd python-notes/
 
 # Create a venv (optional)
-python -m venv .venv
+python3 -m venv .venv
 source .venv/bin/activate
 
 # Install dependencies
@@ -48,4 +48,4 @@ jupyter-lab <notebook_name>.ipynb
 
 # 📜 Libre Software
 
-This project is licensed under the GNU General Public License v3.0. You are free to use, modify, and distribute this software under the terms of the license. For more information, please refer to the [LICENSE](LICENSE) file.
+If you have ideas for improvements or new features, please open an issue or submit a pull request. Make sure to follow the existing code style and include tests for any new functionality. Licensed under the GNU GPL v3, so you are free to use, modify, and distribute this software. Please refer to the [LICENSE](LICENSE) for more!
